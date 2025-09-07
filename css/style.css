@@ -1,0 +1,60 @@
+/*************** Reset *********************/
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+img {
+width: 100%;
+height: auto;
+display: block;
+}
+
+h1 {
+  font-family: "Playfair Display SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  font-family: "Amethysta", serif;
+  font-weight: 400;
+  font-style: normal;
+  border-bottom: 2px solid black
+}
+
+h3 {
+  color: hotpink;
+}
+
+p {
+  font-family: "Amethysta", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+  
+
+section {
+  border: 10px;
+  border-style: solid;
+  margin: 10px;
+  padding: 10px;
+}
+
+section.green {
+    border-color: green;
+}
+
+section.blue {
+    border-color: blue;
+}
+
+section.palevioletred {
+    border-color: palevioletred;
+}
+
+ul {
+  padding-left: 30px;
+}
